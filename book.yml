@@ -1,0 +1,20 @@
+slug: kashf-al-ghumma
+source_id: 16214
+source_key: "16214-ar-kashfol"
+title:
+  original: "كشف الغمه في معرفه الائمه ( عليه السلام )"
+  en: "Kashf al-Ghumma"
+author:
+  original: "علی بن عیسی اربلی"
+language: "ar"
+volume_count: 4
+license: free-publication (as declared by the collection; verify per volume before redistribution)
+status: raw-source
+outputs:
+  web: planned   # Astro static site from content/
+  pdf: planned   # context-lmtx, printable
+  translations: planned  # top-10 world languages, glossary-aligned
+provenance:
+  downloaded_via: ghbook_downloader.py (original URL not recorded)
+  archived_at: 2026-12-05
+  source_files_kept_verbatim: true
