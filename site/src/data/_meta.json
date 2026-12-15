@@ -7,5 +7,6 @@
   ],
   "source_language": "ar",
   "author": "علی بن عیسی اربلی",
-  "volumes": 4
+  "volumes": 4,
+  "exports": "volumes"
 }
